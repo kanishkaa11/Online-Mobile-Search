@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Amazon Suite]">
+  <test thread-count="5" name="Mobile Search Test(failed)">
+    <classes>
+      <class name="testcases.MobileSearchTest">
+        <methods>
+          <include name="setup"/>
+          <include name="tearDown"/>
+          <include name="mobileSearchTest"/>
+        </methods>
+      </class> <!-- testcases.MobileSearchTest -->
+    </classes>
+  </test> <!-- Mobile Search Test(failed) -->
+</suite> <!-- Failed suite [Amazon Suite] -->

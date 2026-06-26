@@ -1,0 +1,9 @@
+<suite name="Amazon Suite">
+ 
+    <test name="Mobile Search Test">
+        <classes>
+            <class name="testcases.MobileSearchTest"/>
+        </classes>
+    </test>
+ 
+</suite>
